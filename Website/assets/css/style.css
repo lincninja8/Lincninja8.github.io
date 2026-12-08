@@ -1,0 +1,70 @@
+body {
+      background-color: rgb(43, 10, 75);
+      font-family: 'Fredoka', sans-serif;
+      zoom: 125%;
+    }
+    h1 {
+      color: rgb(255, 208, 0);
+    }
+    .aboutcard {
+      color: rgb(255, 208, 0);
+    }
+    .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: rgb(255, 208, 0);
+    color: #000000 !important;
+    text-decoration: none !important;
+    border-radius: 6px;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: bold;
+    font-size: 16px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin: 2px;
+    border: 3px solid #000000;
+    }
+    .btn:hover {
+    background-color: #ffe572;
+    transform: scale(1.1)
+    }
+    footer {
+        color: white
+    
+    }
+    a {
+        color: white
+    }
+    .fredoka-uniquifier {
+    font-family: "Fredoka", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    }
+    .container {
+      max-width: 1000px; /* Limits how wide the page gets */
+      margin: 0 auto;    /* Centers the container horizontally */
+      padding: 20px;     /* Adds breathing room on smaller screens */
+      text-align: center;
+    }
+    footer {
+      max-width: 1000px; /* Limits how wide the page gets */
+      margin: 0 auto;    /* Centers the container horizontally */
+      padding: 20px;     /* Adds breathing room on smaller screens */
+      text-align: center;
+    }
+    img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 60px;
+    }
+        h1 {
+      font-size: 3rem;
+    }
+    
+    iframe {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    }
