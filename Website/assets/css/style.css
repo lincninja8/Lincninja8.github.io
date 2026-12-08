@@ -1,9 +1,9 @@
 @font-face {
-  font-family: 'aseprite';
-  src: url('./assets/aseprite.otf') format('opentype');
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
+    font-family: 'aseprite';
+    src: url('../aseprite.otf') format('opentype');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
 }
 body {
       background: linear-gradient(to right, #009797, #004a75);
