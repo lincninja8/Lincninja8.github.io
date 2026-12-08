@@ -9,7 +9,6 @@ body {
       background: linear-gradient(to right, #009797, #004a75);
       font-family: 'aseprite', sans-serif;
       zoom: 125%;
-      backdrop-filter: blur(5px)
     }
     h1 {
       color: rgb(0, 255, 221);
